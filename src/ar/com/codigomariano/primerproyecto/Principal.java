@@ -1,10 +1,16 @@
 package ar.com.codigomariano.primerproyecto;
 
+import java.util.Scanner;
+
 public class Principal {
 
 	public static void main(String[] args) {
-		System.out.println("Hola Mundo");
-
+	
+		Scanner consola =new Scanner(System.in);
+		System.out.print("Escriba su nombre:");
+		String nombre = consola.nextLine();
+		System.out.println("Hola "+nombre+" ,bienvenido al mundo de Java");	
+		consola.close();
 	}
 
 }
