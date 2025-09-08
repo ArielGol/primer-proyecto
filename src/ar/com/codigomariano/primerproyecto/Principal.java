@@ -1,6 +1,5 @@
 package ar.com.codigomariano.primerproyecto;
 
-import java.util.Scanner;
 
 public class Principal {
 
